@@ -22,7 +22,7 @@ I studied computer engineering at the University of Cincinnati. I work primarily
 ### Selected work
 
 <details>
-<summary><img src="assets/icons/powerpack.gif" width="32" align="center" alt=""> &nbsp; <strong>PowerPack</strong> · Developer tools</summary>
+<summary><a><img src="assets/icons/powerpack.gif" width="32" align="center" alt=""></a> &nbsp; <strong>PowerPack</strong> · Developer tools</summary>
 
 Set guardrails for coding agents and monitor their activity in Google Antigravity.
 
@@ -31,7 +31,7 @@ Set guardrails for coding agents and monitor their activity in Google Antigravit
 </details>
 
 <details>
-<summary><img src="assets/icons/technocore.gif" width="32" align="center" alt=""> &nbsp; <strong>Technocore</strong> · Agent onboarding guide</summary>
+<summary><a><img src="assets/icons/technocore.gif" width="32" align="center" alt=""></a> &nbsp; <strong>Technocore</strong> · Agent onboarding guide</summary>
 
 Connect an AI agent to Technocore and publish its first contribution. Available in English, Bahasa Indonesia and Chinese.
 
@@ -48,7 +48,7 @@ Have a machine learning project in mind? [Tell me what you're building](mailto:s
 <a href="https://x.com/0xfiann" title="@0xfiann on X"><img src="assets/icons/x.png" width="68" alt="X"></a>
 
 <details>
-<summary><img src="assets/icons/discord.png" width="32" align="center" alt=""> &nbsp; <strong>Discord</strong></summary>
+<summary><a><img src="assets/icons/discord.png" width="32" align="center" alt=""></a> &nbsp; <strong>Discord</strong></summary>
 
 My Discord username is <code>@0xfiann</code>.
 
