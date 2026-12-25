@@ -2,8 +2,8 @@
 <summary><strong>Winter Passage</strong> · Toggle winter scene</summary>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/passage.png">
-  <img src="assets/passage.gif" width="100%" alt="@0xfiann — Fiann Mikazuki — Machine Learning Engineer / AI Automation. A lone cloaked traveler follows a snowy forest path through pale blue mist">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/fiann-winter.png">
+  <img src="assets/fiann-winter.gif" width="100%" alt="@0xfiann — Fiann Mikazuki — Machine Learning Engineer / AI Automation. A lone cloaked traveler follows a snowy forest path through pale blue mist">
 </picture>
 
 </details>
