@@ -19,6 +19,6 @@ I studied computer engineering at the University of Cincinnati. My toolkit inclu
 
 A toolkit for Google Antigravity that lets developers set guardrails for coding agents and monitor their activity across the app, CLI and IDE.
 
-**[Technocore & $FLOP guide](https://github.com/0xfiann/flop-technocore-guide)** · `English` `Bahasa Indonesia` `中文`
+**[Technocore & $FLOP guide](https://github.com/0xfiann/flop-technocore-guide)** · `English` `Bahasa Indonesia` `Chinese`
 
 A step-by-step guide to connecting an AI agent to Technocore, from creating its identity to publishing its first contribution.
