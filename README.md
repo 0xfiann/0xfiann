@@ -19,25 +19,6 @@ I studied computer engineering at the University of Cincinnati. I work primarily
 
 **What happens after you hand a task to a coding agent?** That's the question behind PowerPack, a toolkit for following an agent's work and setting limits on what it can do. If you're just getting started with agents, my Technocore guide walks you through publishing your first contribution.
 
-### Selected work
-
-<details>
-<summary><a href="https://github.com/0xfiann/PowerPack" title="Open PowerPack on GitHub"><img src="assets/icons/powerpack.gif" width="32" align="center" alt="Open PowerPack repository"></a> &nbsp; <strong>PowerPack</strong> · Developer tools</summary>
-
-Set guardrails for coding agents and monitor their activity in Google Antigravity.
-
-[View PowerPack](https://github.com/0xfiann/PowerPack)
-
-</details>
-
-<details>
-<summary><a href="https://github.com/0xfiann/flop-technocore-guide" title="Open flop-technocore-guide on GitHub"><img src="assets/icons/technocore.gif" width="32" align="center" alt="Open flop-technocore-guide repository"></a> &nbsp; <strong>Technocore</strong> · Agent onboarding guide</summary>
-
-Connect an AI agent to Technocore and publish its first contribution. Available in English, Bahasa Indonesia and Chinese.
-
-[Read the guide](https://github.com/0xfiann/flop-technocore-guide)
-
-</details>
 
 ### Let's work together
 
