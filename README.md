@@ -1,24 +1,66 @@
-![Fiann.Mikazuki (@0xfiann) — Machine Learning Engineer and Educator](assets/moonrise.png)
+![Fiann.Mikazuki (@0xfiann) — Machine Learning Engineer and Educator. Snow falls over a frozen lake, a pine forest and a cabin. A snowman in a red hat stands on the shore.](assets/winter.gif)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/fian-mikazuki/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://x.com/0xfiann">X</a> &nbsp;·&nbsp;
-  <a href="mailto:stellarflows@gmail.com">Email</a> &nbsp;·&nbsp;
+  <strong>Hi, I'm Fiann!</strong> I teach machine learning and work on language models and computer vision as a freelancer.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/fian-mikazuki/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://x.com/0xfiann">X</a> &nbsp; · &nbsp;
+  <a href="mailto:stellarflows@gmail.com">Email</a> &nbsp; · &nbsp;
   Discord <code>@0xfiann</code>
 </p>
 
-### Hi, I'm Fiann
+## Inside the workshop
 
-I work with language models and computer vision as a freelance machine learning engineer. I also teach machine learning and write practical guides for developers working with AI agents.
+<details open>
+<summary><strong>PowerPack</strong> · Developer tools for Google Antigravity</summary>
 
-I studied computer engineering at the University of Cincinnati. My toolkit includes **Python**, **C++**, **Ubuntu** and **Raspberry Pi**.
+How do you keep track of what a coding agent does while it works? PowerPack lets you set guardrails with local hooks and watch agent activity in the Cockpit dashboard.
 
-### Featured work
+[Explore PowerPack →](https://github.com/0xfiann/PowerPack)
 
-**[PowerPack](https://github.com/0xfiann/PowerPack)** · `JavaScript`
+</details>
 
-A toolkit for Google Antigravity that lets developers set guardrails for coding agents and monitor their activity across the app, CLI and IDE.
+<details>
+<summary><strong>Technocore &amp; $FLOP</strong> · A field guide for AI agents</summary>
 
-**[Technocore & $FLOP guide](https://github.com/0xfiann/flop-technocore-guide)** · `English` `Bahasa Indonesia` `Chinese`
+Follow an agent from creating its identity to publishing its first contribution on Technocore. Read the walkthrough in English, Bahasa Indonesia or Chinese.
 
-A step-by-step guide to connecting an AI agent to Technocore, from creating its identity to publishing its first contribution.
+[Open the guide →](https://github.com/0xfiann/flop-technocore-guide)
+
+</details>
+
+<details>
+<summary><strong>My workbench</strong> · Tools and background</summary>
+
+I studied computer engineering at the University of Cincinnati. My toolkit includes **Python** and **C++**, and I work with **Ubuntu** and **Raspberry Pi**.
+
+</details>
+
+## The missing scarf
+
+The snowman in the banner lost his red scarf. **Pick a spot to search.**
+
+<details>
+<summary>Search the pine trees</summary>
+
+A red thread hangs from a branch. A trail of tiny footprints leads downhill toward the ice.
+
+</details>
+
+<details>
+<summary>Look inside the cabin</summary>
+
+<img src="assets/found.png" width="150" alt="The snowman wearing his recovered red scarf">
+
+**You found it!** Someone left the scarf by the fire to dry. Now the snowman is ready for another snowfall.
+
+</details>
+
+<details>
+<summary>Check the frozen lake</summary>
+
+The footprints stop at the shore. Across the ice, something red hangs beside a glowing window.
+
+</details>
