@@ -1,24 +1,33 @@
-![Fiann.Mikazuki (@0xfiann) — Machine Learning Engineer and Educator](assets/moonrise.png)
+<details open>
+<summary><strong>Winter Passage</strong> · Toggle winter scene</summary>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/fian-mikazuki/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://x.com/0xfiann">X</a> &nbsp;·&nbsp;
-  <a href="mailto:stellarflows@gmail.com">Email</a> &nbsp;·&nbsp;
-  Discord <code>@0xfiann</code>
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/passage.png">
+  <img src="assets/passage.gif" width="100%" alt="A lone cloaked traveler follows a snowy forest path through pale blue mist">
+</picture>
 
-### Hi, I'm Fiann
+</details>
 
-I work with language models and computer vision as a freelance machine learning engineer. I also teach machine learning and write practical guides for developers working with AI agents.
+## Fiann Mikazuki
 
-I studied computer engineering at the University of Cincinnati. My toolkit includes **Python**, **C++**, **Ubuntu** and **Raspberry Pi**.
+I teach machine learning and build language and computer vision models.
 
-### Featured work
+[LinkedIn](https://www.linkedin.com/in/fian-mikazuki/) · [X](https://x.com/0xfiann) · [Email](mailto:stellarflows@gmail.com) · Discord `@0xfiann`
 
-**[PowerPack](https://github.com/0xfiann/PowerPack)** · `JavaScript`
+<details>
+<summary><strong>PowerPack</strong> · Developer tools</summary>
 
-A toolkit for Google Antigravity that lets developers set guardrails for coding agents and monitor their activity across the app, CLI and IDE.
+Set guardrails for coding agents and monitor their activity in Google Antigravity.
 
-**[Technocore & $FLOP guide](https://github.com/0xfiann/flop-technocore-guide)** · `English` `Bahasa Indonesia` `Chinese`
+[View PowerPack](https://github.com/0xfiann/PowerPack)
 
-A step-by-step guide to connecting an AI agent to Technocore, from creating its identity to publishing its first contribution.
+</details>
+
+<details>
+<summary><strong>Technocore</strong> · Agent onboarding guide</summary>
+
+Connect an AI agent to Technocore and publish its first contribution. Available in English, Bahasa Indonesia and Chinese.
+
+[Read the guide](https://github.com/0xfiann/flop-technocore-guide)
+
+</details>
