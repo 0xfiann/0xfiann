@@ -1,4 +1,12 @@
-![Pixel art of a frozen alpine lake, snow-covered peaks and pine trees under a clear blue sky](assets/alpine.png)
+<details open>
+<summary><strong>Moonlit Crossing</strong> · Toggle winter scene</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/crossing.png">
+  <img src="assets/crossing.gif" width="100%" alt="A stag on a stone bridge above a frozen stream, framed by moonlit pines and falling snow">
+</picture>
+
+</details>
 
 ## Fiann Mikazuki
 
