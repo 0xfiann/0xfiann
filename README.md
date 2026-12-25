@@ -19,6 +19,7 @@ I studied computer engineering at the University of Cincinnati. I work primarily
 <a href="https://doc.rust-lang.org/book/" title="Rust documentation"><img src="assets/icons/rust.png" width="83" alt="Rust"></a>
 <a href="https://www.typescriptlang.org/docs/" title="TypeScript documentation"><img src="assets/icons/typescript.png" width="124" alt="TypeScript"></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript documentation"><img src="assets/icons/javascript.png" width="121" alt="JavaScript"></a>
+<a href="https://go.dev/doc/" title="Go documentation"><img src="assets/icons/go.png" width="80" alt="Go (Golang)"></a>
 
 **What happens after you hand a task to a coding agent?** That's the question behind PowerPack, a toolkit for following an agent's work and setting limits on what it can do. If you're just getting started with agents, my Technocore guide walks you through publishing your first contribution.
 
