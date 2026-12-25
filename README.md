@@ -1,9 +1,9 @@
 <details open>
-<summary><strong>Moonlit Crossing</strong> · Toggle winter scene</summary>
+<summary><strong>Winter Passage</strong> · Toggle winter scene</summary>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/crossing.png">
-  <img src="assets/crossing.gif" width="100%" alt="A stag on a stone bridge above a frozen stream, framed by moonlit pines and falling snow">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/passage.png">
+  <img src="assets/passage.gif" width="100%" alt="A lone cloaked traveler follows a snowy forest path through pale blue mist">
 </picture>
 
 </details>
