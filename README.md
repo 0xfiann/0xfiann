@@ -10,9 +10,9 @@
 
 ## Hi, I'm Fiann Mikazuki
 
-I'm a **freelance machine learning engineer and educator**. I build language and computer vision models, automate workflows with AI agents, and teach developers how to use these tools.
+I'm a **freelance machine learning engineer and ai automation**. I build language and computer vision models, automate workflows with AI agents, and teach developers how to use these tools.
 
-I studied computer engineering at the University of Cincinnati. I work primarily with these languages.
+I studied computer engineering at the University of . I work primarily with these languages.
 
 <a href="https://docs.python.org/3/" title="Python documentation"><img src="assets/icons/python.png" width="113" alt="Python"></a>
 <a href="https://en.cppreference.com/w/cpp/" title="C++ reference"><img src="assets/icons/cplusplus.png" width="92" alt="C++"></a>
