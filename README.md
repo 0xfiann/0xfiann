@@ -16,6 +16,9 @@ I studied computer engineering at the University of Cincinnati. I work primarily
 
 <a href="https://docs.python.org/3/" title="Python documentation"><img src="assets/icons/python.png" width="113" alt="Python"></a>
 <a href="https://en.cppreference.com/w/cpp/" title="C++ reference"><img src="assets/icons/cplusplus.png" width="92" alt="C++"></a>
+<a href="https://doc.rust-lang.org/book/" title="Rust documentation"><img src="assets/icons/rust.png" width="83" alt="Rust"></a>
+<a href="https://www.typescriptlang.org/docs/" title="TypeScript documentation"><img src="assets/icons/typescript.png" width="124" alt="TypeScript"></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript documentation"><img src="assets/icons/javascript.png" width="121" alt="JavaScript"></a>
 
 **What happens after you hand a task to a coding agent?** That's the question behind PowerPack, a toolkit for following an agent's work and setting limits on what it can do. If you're just getting started with agents, my Technocore guide walks you through publishing your first contribution.
 
