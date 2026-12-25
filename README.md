@@ -3,14 +3,14 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/passage.png">
-  <img src="assets/passage.gif" width="100%" alt="A lone cloaked traveler follows a snowy forest path through pale blue mist">
+  <img src="assets/passage.gif" width="100%" alt="@0xfiann — Fiann Mikazuki — Machine Learning Engineer / AI Automation. A lone cloaked traveler follows a snowy forest path through pale blue mist">
 </picture>
 
 </details>
 
 ## Hi, I'm Fiann Mikazuki
 
-I'm a **freelance machine learning engineer and educator**. I build language and computer vision models and teach developers how to use them.
+I'm a **freelance machine learning engineer and educator**. I build language and computer vision models, automate workflows with AI agents, and teach developers how to use these tools.
 
 I studied computer engineering at the University of Cincinnati. Python and C++ are the tools I reach for most often.
 
